@@ -162,5 +162,5 @@ This is a workshop project. Open an issue to report a bug or suggest a change.
 
 ## License & Ownership
 
-This repository has no licence file, so default copyright applies.
+No licence file; all rights reserved by the author.
 Maintained by fluke-suphanut.
